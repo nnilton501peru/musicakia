@@ -1,0 +1,30 @@
+{
+  "name": "Harxora Vibez",
+  "short_name": "Harxora",
+  "description": "Tu biblioteca musical personal. Tu música. Tu espacio. Sin conexión.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0a0a1a",
+  "background_color": "#0a0a1a",
+  "categories": [
+    "music",
+    "entertainment",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20300%20300%27%3E%3Crect%20width%3D%27300%27%20height%3D%27300%27%20rx%3D%2770%27%20fill%3D%27%231a0c10%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%278%27/%3E%3Cpath%20d%3D%27M120%2080%20L120%20190%27%20stroke%3D%27%23F7C1C1%27%20stroke-width%3D%2710%27%20stroke-linecap%3D%27round%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M120%2080%20L185%2065%20L185%20175%27%20stroke%3D%27%23F7C1C1%27%20stroke-width%3D%2710%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20fill%3D%27none%27/%3E%3Cellipse%20cx%3D%27105%27%20cy%3D%27200%27%20rx%3D%2724%27%20ry%3D%2719%27%20fill%3D%27%23E24B4A%27/%3E%3Cellipse%20cx%3D%27170%27%20cy%3D%27185%27%20rx%3D%2724%27%20ry%3D%2719%27%20fill%3D%27%23E24B4A%27/%3E%3Cpath%20d%3D%27M46%20150%20Q32%20165%2046%20180%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M28%20135%20Q8%20165%2028%20195%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%20opacity%3D%270.5%27/%3E%3Cpath%20d%3D%27M254%20150%20Q268%20165%20254%20180%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M272%20135%20Q292%20165%20272%20195%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%20opacity%3D%270.5%27/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20300%20300%27%3E%3Crect%20width%3D%27300%27%20height%3D%27300%27%20rx%3D%2770%27%20fill%3D%27%231a0c10%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%278%27/%3E%3Cpath%20d%3D%27M120%2080%20L120%20190%27%20stroke%3D%27%23F7C1C1%27%20stroke-width%3D%2710%27%20stroke-linecap%3D%27round%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M120%2080%20L185%2065%20L185%20175%27%20stroke%3D%27%23F7C1C1%27%20stroke-width%3D%2710%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20fill%3D%27none%27/%3E%3Cellipse%20cx%3D%27105%27%20cy%3D%27200%27%20rx%3D%2724%27%20ry%3D%2719%27%20fill%3D%27%23E24B4A%27/%3E%3Cellipse%20cx%3D%27170%27%20cy%3D%27185%27%20rx%3D%2724%27%20ry%3D%2719%27%20fill%3D%27%23E24B4A%27/%3E%3Cpath%20d%3D%27M46%20150%20Q32%20165%2046%20180%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M28%20135%20Q8%20165%2028%20195%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%20opacity%3D%270.5%27/%3E%3Cpath%20d%3D%27M254%20150%20Q268%20165%20254%20180%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M272%20135%20Q292%20165%20272%20195%27%20stroke%3D%27%23E24B4A%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%20opacity%3D%270.5%27/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
